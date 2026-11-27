@@ -1,0 +1,17 @@
+datos/
+dist/
+build/
+*.egg-info/
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+_port.py

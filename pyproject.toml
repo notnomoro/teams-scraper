@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teams-scraper"
+version = "1.0.0"
+description = "Selenium tool that helps students read academic Microsoft Teams into a store they control."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ferrán Ortega" }]
+keywords = ["microsoft-teams", "teams", "academic", "students", "scraper", "selenium"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+dependencies = ["selenium>=4.25"]
+
+[project.urls]
+Homepage = "https://github.com/notnomoro/teams-scraper"
+Documentation = "https://notnomoro.github.io/teams-scraper-wiki/"
+Issues = "https://github.com/notnomoro/teams-scraper/issues"
+Changelog = "https://github.com/notnomoro/teams-scraper/blob/main/CHANGELOG.md"
+
+[project.scripts]
+teams-scraper = "teams_scraper.cli:console_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+teams_scraper = ["locales/*.json"]
