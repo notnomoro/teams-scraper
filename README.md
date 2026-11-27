@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <strong>It reads your class Teams and keeps the result on your computer.</strong><br>
-  Assignments, files, grades, and posts. It does not turn work in.
+  <strong>It reads your class Microsoft Teams and keeps the result on your computer.</strong><br>
+  Assignments, files, grades, and posts. A Python command-line tool with Selenium and a local store. It does not turn work in.
 </p>
 
 <p align="center">

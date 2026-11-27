@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <strong>Lee el Teams de tus clases y lo deja en tu máquina.</strong><br>
-  Tareas, archivos, notas y publicaciones. No entrega trabajos.
+  <strong>Lee el Microsoft Teams de tus clases y lo deja en tu máquina.</strong><br>
+  Tareas, archivos, notas y publicaciones. Una herramienta de línea de comandos en Python, con Selenium y un almacén local. No entrega trabajos.
 </p>
 
 <p align="center">
